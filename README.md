@@ -41,9 +41,3 @@ The work is presented as **industrial test-engineering and automation experience
 This is a **documentation-only repository**. It contains **no project source code, vendor or equipment models, company identifiers, original figures, serial exchanges, command sequences, implementation details, numerical measurements, benchmarks, or original company reports**. A general conceptual diagram in the public report illustrates an engineering workflow, not an actual system design.
 
 Any public description of employer-associated work must comply with applicable confidentiality agreements and should be approved by the organization before publication.
-
-## Author
-
-**Hannaneh Sadat Ahmadi**
-
-*Public portfolio summary of confidential industrial engineering experience.*
